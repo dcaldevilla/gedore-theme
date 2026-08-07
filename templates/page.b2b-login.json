@@ -11,7 +11,32 @@
   "sections": {
     "main": {
       "type": "main-b2b-login",
-      "settings": {}
+      "settings": {
+        "title": "Acceso para profesionales",
+        "intro_text": "Accede a tu cuenta para consultar tus precios y realizar pedidos.",
+        "login_email": "Correo electrónico",
+        "login_password": "Contraseña",
+        "sign_in": "Iniciar sesión",
+        "forgot_password": "¿Has olvidado la contraseña?",
+        "open_account_title": "¿Quieres abrir una cuenta profesional?",
+        "open_account_text": "<p>Solicita el alta rellenando el formulario. Revisaremos tus datos y te confirmaremos por correo electrónico.</p>",
+        "open_account_button": "Solicitar alta",
+        "apply_submit": "Enviar solicitud",
+        "form_message_success": "Hemos recibido tu solicitud. La revisaremos y te responderemos por correo electrónico.",
+        "form_message_error": "No hemos podido enviar la solicitud. Revisa los campos obligatorios.",
+        "form_email_subject": "Nueva solicitud de alta B2B",
+        "form_email_field1": "Razón social",
+        "form_email_field1_required": true,
+        "form_email_field2": "Correo electrónico",
+        "form_email_field3": "Teléfono",
+        "form_email_field3_required": true,
+        "form_email_field4": "NIF / CIF de la empresa",
+        "form_email_field4_required": true,
+        "form_email_field5": "Comentarios",
+        "form_email_field5_required": false,
+        "explore_features": "Descubre las ventajas de comprar como profesional →",
+        "faq_title": "Preguntas frecuentes"
+      }
     }
   },
   "order": [

@@ -10,6 +10,10 @@ Both `a69b0a-8d.myshopify.com` and `gedore-iberica.myshopify.com` resolve to thi
 
 **App status (7-ago-2026):** BSS Commerce (B2B Suite Lock & Login) y SparkLayer están desinstaladas, y el código de ambas se ha retirado del tema. La única app con app embed es Fontify. Ojo: `sections/main-b2b-login.liquid` (página `/pages/b2b-login`) es boilerplate de origen SparkLayer pero funciona con formularios nativos de Shopify — se mantiene a propósito.
 
+**Alta B2B y Companies.** La página `/pages/b2b-login` recoge la solicitud (razón social, NIF/CIF, teléfono) y la envía **por correo** — no crea ficha de cliente. Es una limitación de Shopify, no una decisión de diseño: `{% form 'create_customer' %}` no acepta `tags` ni `note`, `{% form 'customer' %}` solo guarda email y etiquetas, y **ningún formulario Liquid puede escribir metacampos de cliente**. Para que el NIF llegue solo a la ficha haría falta la app Shopify Forms o un script contra la Admin API.
+
+La Company se crea a mano en **Clientes → Empresas**. Antes de crear, **buscar siempre por NIF**: si ya existe una Company con ese `taxRegistrationId`, hay que añadir el cliente como contacto en vez de crear otra. Saltarse ese paso es lo que produjo cuatro cuentas con el mismo NIF antes de la migración de agosto de 2026. Convenio del NIF: prefijo `ES` y mayúsculas (`ESB01382886`), guardado en `taxRegistrationId` y duplicado en `externalId` de la Company.
+
 **El tema publicado es la fuente de la verdad.** Se edita desde el admin de Shopify, así que el repo se desincroniza. Haz `shopify theme pull` antes de trabajar y nunca hagas `push` sin haber sincronizado.
 
 ## Development Commands
